@@ -63,7 +63,6 @@ For different parts of the app, different licenses apply.
 * [[License for Android specific sources]]
 * [[License for protocol specific sources]]
 * [[License for Google icons]]
-* [[License for distributing the CaCert root certificate]]
 
 
 # Can I contribute?
