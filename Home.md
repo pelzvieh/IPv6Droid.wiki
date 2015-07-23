@@ -11,17 +11,13 @@ IPv6Droid is currently an Android client for SixXS tunnels, in order to bring IP
 No matter if it's a mobile phone or a tablet, perhaps even an Android TV (untested).
 
 The device must run one of the following versions of Android:
-* 4.0.x
-* 4.1.x
-* 4.2.x
-* 4.3.x
-* 5.0.x
-* 5.1.x
+* 4.0.x, 4.1.x, 4.2.x, 4.3.x
+* 5.0.x, 5.1.x
 (and hopefully lots to come).
 
 **You don't need root access at your Android device.**
 
-IPv6Droid and Android 4.4.x do not go together well because of severe bugs in that Android releases concerning VPN functionality: [[how to run on Android 4.4]] (...and you will need root access...)
+IPv6Droid and Android 4.4.x do not go together well because of severe bugs in these Android releases concerning VPN functionality: [[how to run on Android 4.4]] (...and you will need root access...)
 
 ## Get IPv6Droid
 * right onto your device: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
@@ -43,6 +39,10 @@ Keep your SixXS account details at hand and start IPv6Droid. It will directly pr
 Back in main view, you can now start IPv6 by tapping the button **please start** (or the play icon). Please try to do this first at a location where your device has a stable network connection. The tunnel settings will be queried and the IPv6 tunnel should build up, visualized by a progress bar and some indication of the current activity.
 
 You might want to test that IPv6 is working on your device, for example by calling this URL: http://test-ipv6.com
+
+# More reading
+
+* Find out more in the [[user manual]]. Also, feel free to contribute!
 
 # Misc.
 I am using Android Studio already to develop. I didn't test yet to build the project from a fresh checkout, so some required resources might be missing. If so, this is not intentional, and I'll be happy to help out solving the problem.
@@ -72,18 +72,6 @@ If there are relevant changes to your AYIYA tunnels and your previously selected
 However, as long as your existing configuration is proven to work, no reload will occur. This might be undesirable in rare circumstances, e.g. if you have an additional tunnel configuration available and you want to use this with your device.
 
 For such a case, you can force a reload of the tunnel configuration from the extended menu (either press the menu button of your device, if available, or press the ... button at the right of the button bar). Please use this function with consideration, only if there's reason to believe a change to the list of tunnels might have occurred.
-
-# What are the design goals? Why have you written this tool?
-
-Goal 1: An IPv6 solution for Android without the need to root the device.
-
-Goal 2: Keeping up the tunnel in changing networks without triggering the "do not restart the TIC client" policy of SixXS.
-
-Goal 3: Usable by end users.
-
-Goal 1 and 2 are met by the codebase as of 25th August 2013.
-
-Goal 3 partially, I hope, with the release of 3rd September.
 
 # Licenses
 
