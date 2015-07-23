@@ -2,7 +2,7 @@ Welcome to the IPv6Droid wiki!
 
 # What is IPv6Droid?
 
-IPv6Droid is currently an Android client for SixXS tunnels, in order to bring IPv6 support to Android mobile devices on networks that do not support IPv6 (specifically, all mobile networks in Germany at the time of writing).
+IPv6Droid is an Android client for SixXS tunnels, in order to bring IPv6 support to Android mobile devices on networks that do not support IPv6 (specifically, all mobile networks in Germany at the time of writing).
 
 # What is required to get IPv6 on my device?
 
