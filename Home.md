@@ -6,17 +6,46 @@ IPv6Droid is currently an Android client for SixXS tunnels, in order to bring IP
 
 # What is required to get IPv6 on my device?
 
-You'll need an account at SixXS and apply there for an AYIYA tunnel. This service is free of cost, but you will be asked some person-related data and a statement what use you're going to make with your tunnel.
+## Get a device
 
-The about only thing there you could make wrong with using your tunnel with IPv6Droid is to apply for something different than an AYIYA tunnel. IPv6Droid does not support all the options of the AICCU client available from SixXS.
+No matter if it's a mobile phone or a tablet, perhaps even an Android TV (untested).
 
+The device must run one of the following versions of Android:
+* 4.0.x
+* 4.1.x
+* 4.2.x
+* 4.3.x
+* 5.0.x
+* 5.1.x
+(and hopefully lots to come).
+
+**You don't need root access at your Android device.**
+
+IPv6Droid and Android 4.4.x do not go together well because of severe bugs in that Android releases concerning VPN functionality: [[how to run on Android 4.4]] (...and you will need root access...)
+
+## Get IPv6Droid
+* right onto your device: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
+* or build yourself: [[how to build]]
+
+## Get a tunnel
+You'll need an account at SixXS and apply there for an AYIYA tunnel. Follow [their instructions](https://www.sixxs.net/faq/account/?faq=10steps) up to step 6 (tunnel request phase).
+
+** Make sure you select AYIYA and nothing different! **
+
+This service is free of cost, but you will be asked some person-related data and a statement what use you're going to make with your tunnel.
+
+As a result, you will have an account, user name and password to log in, and an associated tunnel within a few days.
+
+## First time start of IPv6Droid
+
+Keep your SixXS account details at hand and start IPv6Droid. It will directly present the account settings. Fill in your username and password. As TIC host, fill in **tic.sixxs.net**
+
+Back in main view, you can now start IPv6 by tapping the button **please start** (or the play icon). Please try to do this first at a location where your device has a stable network connection. The tunnel settings will be queried and the IPv6 tunnel should build up, visualized by a progress bar and some indication of the current activity.
+
+You might want to test that IPv6 is working on your device, for example by calling this URL: http://test-ipv6.com
+
+# Misc.
 I am using Android Studio already to develop. I didn't test yet to build the project from a fresh checkout, so some required resources might be missing. If so, this is not intentional, and I'll be happy to help out solving the problem.
-
-An official version of IPv6Droid is available via [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid).
-
-You need an Android device running Android 4.0 or later.
-
-**You don't need root at your Android device.**
 
 # What is the current state of IPv6Droid?
 
