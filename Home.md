@@ -43,6 +43,7 @@ You might want to test that IPv6 is working on your device, for example by calli
 # More reading
 
 * Find out more in the [[user manual]]. Also, feel free to contribute!
+* Join the community on [Google Plus](https://plus.google.com/communities/117623321213806991611).
 
 # Licenses
 
@@ -62,4 +63,3 @@ I put IPv6Droid under GPL. You're very welcome to contribute!
 Please find the privacy statement (in German) under the following link:
 
 http://www.flying-snail.de/datenschutzrichtlinie.html#ipv6droid
-
