@@ -40,7 +40,15 @@ As a result, you will have an account, user name and password to log in, and an 
 
 Keep your SixXS account details at hand and start IPv6Droid. It will directly present the account settings. Fill in your username and password. As TIC host, fill in **tic.sixxs.net**
 
-Back in main view, you can now start IPv6 by tapping the button **please start** (or the play icon). Please try to do this first at a location where your device has a stable network connection. The tunnel settings will be queried and the IPv6 tunnel should build up, visualized by a progress bar and some indication of the current activity.
+![Settings dialogue](https://lh4.ggpht.com/UaLi6zrYaaJC45onxe57HqHpOou1SCl28Advytz-7Ic5pqDv-xeNUSBZHkPq7s2t5X8=h900)
+
+Back in main view, you can now start IPv6 by tapping the button **please start** (or the play icon). Please try to do this first at a location where your device has a stable network connection.
+
+![Screenshot of main screen](https://github.com/pelzvieh/IPv6Droid/raw/1.0_Maintainance/IPv6Droid/Documentation/Bildschirmfoto%20Handy%20Start.png)
+
+The tunnel settings will be queried and the IPv6 tunnel should build up, visualized by a progress bar and some indication of the current activity.
+
+![Screenshot of main screen with tunnel up and running](https://lh6.ggpht.com/MHTSMXgOiWwKfmwduJqoJsd2H-_DMXHM1AmQEYIOUr14nzJ1sAPQFvtDehjeMgFlXYk=h900)
 
 You might want to test that IPv6 is working on your device, for example by calling this URL: http://test-ipv6.com
 
