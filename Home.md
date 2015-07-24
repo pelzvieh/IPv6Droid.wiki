@@ -26,11 +26,13 @@ IPv6Droid and Android 4.4.x do not go together well because of severe bugs in th
 ## Get a tunnel
 You'll need an account at SixXS and apply there for an AYIYA tunnel. Follow [their instructions](https://www.sixxs.net/faq/account/?faq=10steps) up to step 6 (tunnel request phase).
 
-** Make sure you select AYIYA and nothing different! **
+**Make sure you select AYIYA and nothing different!**
 
 This service is free of cost, but you will be asked some person-related data and a statement what use you're going to make with your tunnel.
 
 As a result, you will have an account, user name and password to log in, and an associated tunnel within a few days.
+
+![Example screenshot of SixXS account listing](https://github.com/pelzvieh/IPv6Droid/raw/1.0_Maintainance/IPv6Droid/Documentation/Bildschirmfoto%20SixXS.png)
 
 ## First time start of IPv6Droid
 
