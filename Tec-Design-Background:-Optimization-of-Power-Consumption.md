@@ -28,5 +28,9 @@ Seeing that the heartbeat mechanism is in inherent conflict with power optimizat
 * heartbeat packages are only sent if no payload activity happened for one heartbeat interval
 * on mobile networks only, the app imposes a minimum of 300 secs to the heartbeat interval.
 
-The latter may lead to a situation that the provider side assumes the tunnel to be down, and packages coming from outside to the device after a long phase of network inactivity would get lost. Given the fact that most communication of mobile devices in practice is initiated by the device, and remote side sending responses within few seconds, this appears an acceptable tradeoff. 
+The latter may lead to a situation that the provider side assumes the tunnel to be down, and packages coming from outside to the device after a long phase of network inactivity would get lost. Given the fact that most communication of mobile devices in practice is initiated by the device, and remote side sending responses within few seconds, this appears an acceptable tradeoff.
+
+# External Causes of Inefficient Network Usage
+
+Being a VPN app, IPv6Droid's communication behavior is much influenced by the communication behavior of apps using IPv6. Currently, no bundling of inefficient sparse packets transferred from other apps is implemented, nor is there a way to track down the issue to the 3rd party app causing the issue: if a user is running an ill-behaving, IPv6-aware app, resulting power drain will be accounted to IPv6Droid (on Android 5.1 and later) or to the system (on earlier Android releases). We'll have to see if this is going to be a problem. Even if so, I'm not too much a fan of implemented counter-measures in IPv6Droid. Hopefully the doze and app standby mechanisms introduced in Android 6 will cure the problem.
 
