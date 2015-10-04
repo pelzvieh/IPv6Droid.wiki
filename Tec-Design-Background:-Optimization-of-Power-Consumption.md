@@ -19,7 +19,7 @@ Closer inspection - motivated by the article mentioned above - explained a lot a
 * Being relaxed about heartbeat, I made IPv6Droid send a heartbeat packet twice as fast as requested (i.e. in practices every 30 secs)
 * I didn't care determining if a heartbeat was actually required (because of packets with payload being sent already)
 
-Back to the Android Developers article, we learn that IPv6Droid would keep the device's radio in high power mode for 40 seconds each minute an reduced power for 20 seconds, never letting it go to standby mode!
+Back to the Android Developers article, we learn that IPv6Droid would keep the device's radio in high power mode for 40 seconds each minute an reduced power for 20 seconds, never letting it go to standby mode! Also it becomes quite plausible, why the problem became much more prominent: with LTE coming up and coverage growing, a type of mobile network is effective with a much higher power consumption - just to transfer a single small network packet once every minute.
 
 # Changed Priorities in IPv6Droid's Implementation
 
@@ -33,4 +33,3 @@ The latter may lead to a situation that the provider side assumes the tunnel to 
 # External Causes of Inefficient Network Usage
 
 Being a VPN app, IPv6Droid's communication behavior is much influenced by the communication behavior of apps using IPv6. Currently, no bundling of inefficient sparse packets transferred from other apps is implemented, nor is there a way to track down the issue to the 3rd party app causing the issue: if a user is running an ill-behaving, IPv6-aware app, resulting power drain will be accounted to IPv6Droid (on Android 5.1 and later) or to the system (on earlier Android releases). We'll have to see if this is going to be a problem. Even if so, I'm not too much a fan of implemented counter-measures in IPv6Droid. Hopefully the doze and app standby mechanisms introduced in Android 6 will cure the problem.
-
