@@ -58,7 +58,7 @@ Am besten testen Sie gleich, ob IPv6 nun auf Ihrem Gerät funktioniert, z.B. mit
 
 # Weitere Informationen
 
-* Lesen Sie das [[Handbuch]]. Und tragen Sie gerne etwas zu IPv6Droid bei!
+* Lesen Sie die [[Anleitung]]. Und tragen Sie gerne etwas zu IPv6Droid bei!
 * Treten Sie der IPv6-Gruppe auf [Google Plus](https://plus.google.com/communities/117623321213806991611) bei.
 
 # Lizenzen
