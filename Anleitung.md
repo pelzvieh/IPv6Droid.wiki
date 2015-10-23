@@ -7,8 +7,9 @@ Wechseln Sie dann zurück in das Hauptfenster und starten Sie den Tunnel - entwe
 Der mit dem Konto verknüpften Tunnel wird abgefragt und aufgebaut, visualisiert durch einen Fortschrittsbalken und aussagekräftige Bezeichnungen der aktuellen Aktivität.
 
 Unter zwei Bedingungen wird das nicht (unmittelbar) funktionieren:
+
 1. Wenn Sie mehr als einen AYIYA-Tunnel auf Ihrem Konto angelegt haben, wird der Startvorgang unterbrochen. Im Hauptfenster erscheint eine Liste der geeigneten verfügbaren Tunnel - Sie müssen einen davon auswählen, indem Sie auf die kleine Box davor tippen.
-2. Wenn kein AYIYA-Tunnel für das Konto verfügbar bzw. aktiviert ist, kann IPv6Droid nicht funktionieren. Beachten Sie, dass IPv6Droid ausschließlich AYIYA-Tunnel unterstützt. Weiterhin kann es ein paar Tage dauern, bis eine Tunnel-Anfrage durch SixXS freigegeben wird.
+1. Wenn kein AYIYA-Tunnel für das Konto verfügbar bzw. aktiviert ist, kann IPv6Droid nicht funktionieren. Beachten Sie, dass IPv6Droid ausschließlich AYIYA-Tunnel unterstützt. Weiterhin kann es ein paar Tage dauern, bis eine Tunnel-Anfrage durch SixXS freigegeben wird.
 
 ## Tunnel-Einstellungen aktualisieren
 
