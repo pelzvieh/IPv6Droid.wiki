@@ -15,6 +15,7 @@ No matter if it's a mobile phone or a tablet, perhaps even an Android TV (untest
 The device must run one of the following versions of Android:
 * 4.0.x, 4.1.x, 4.2.x, 4.3.x
 * 5.0.x, 5.1.x
+* 6.0.x
 (and hopefully lots to come).
 
 **You don't need root access at your Android device.**
