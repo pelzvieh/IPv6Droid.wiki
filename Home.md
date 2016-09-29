@@ -31,11 +31,11 @@ The device must run one of the following versions of Android:
 
 **Caveat:** IPv6Droid and Android 4.4.x do not go together well because of severe bugs in these Android releases concerning VPN functionality: [[how to run on Android 4.4]] (...and you will need root access...)
 
-# Get IPv6Droid stable
+## Get IPv6Droid stable
 * right onto your device: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
 * or even build yourself: [[how to build]]
 
-# First time start of IPv6Droid
+## First time start of IPv6Droid
 
 * Start the app, wait a few seconds, then press the "Subscribe" button and follow the instructions of the Google purchasing app
 * After completing the purchasing wizard, you see a notice that you have 4 tunnels available. 
