@@ -28,24 +28,12 @@ Ich empfehle jedoch, IPv6Droid unter Android 4.4x nicht zu verwenden.
 * direkt auf’s Gerät: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
 * oder bauen Sie die App selbst: [[how to build]]
 
-## Einen IPv6-Tunnel beantragen
-Sie benötigen ein Konto bei SixXS und müssen darüber einen AYIYA-Tunnel beantragen. Folgen Sie der [10-Schritte-Anleitung](https://www.sixxs.net/faq/account/?faq=10steps) bis zu Schritt 6 (tunnel request phase).
-
-**Passen Sie auf, dass Sie als Tunnel-Typ AYIYA beantragen**
-
-Dieser Dienst ist kostenfrei, allerdings müssen Sie einige personenbezogene Daten und ein Erklärung über den geplanten Einsatz des Tunnels abgeben.
-
-Innerhalb einiger Tage haben Sie Konto, Benutzername und Passwort für den Log-In und einen Ihnen zugeordneten Tunnel.
-
-![Example screenshot of SixXS account listing](https://github.com/pelzvieh/IPv6Droid/raw/1.0_Maintainance/IPv6Droid/Documentation/Bildschirmfoto%20SixXS.png)
-
 ## IPv6Droid erstmals starten
+* Öffnen Sie die App und warten einfach ein paar Sekunden und drücken dann den "Abonnieren"-Knopf. Es erscheint der übliche Google-eigene Dialog und führt Sie durch den Kauf. Es ist nicht erforderlich, bei uns ein Konto zu eröffnen oder Kreditkartendaten zu hinterlegen.
+* Nach erfolgreichem Abschluss des Kaufes aktualisiert sich die Anzeige und zeigt 4 Tunnel als verfügbar an.
+* Drücken Sie den Linkspfeil oder den Zurück-Knopf, um in den Hauptbildschirm zu gelangen. Wählen Sie dort einen der 4 Tunnel aus und drücken den Start-Knopf
 
-Halten Sie Ihre SixXS-Kontodetails griffbereit und starten IPv6Droid. Sie gelangen direkt zu den Konto-Einstellungen. Geben Sie Usernamen und Passwort ein. Als TIC-Server geben Sie an: **tic.sixxs.net**
-
-![Einstellungen](https://lh4.ggpht.com/UaLi6zrYaaJC45onxe57HqHpOou1SCl28Advytz-7Ic5pqDv-xeNUSBZHkPq7s2t5X8=h900)
-
-Wechseln Sie zurück ins Hauptfenster und drücken den Knopf **Bitte starten** (oder auf das Abspielen-Symbol). Führen Sie diesen Schritt beim ersten Mal an einem Ort mit möglichst stabiler Netzverbindung aus.
+Führen Sie diese Schritte beim ersten Mal an einem Ort mit möglichst stabiler Netzverbindung aus.
 
 
 ![Hauptfenster](https://github.com/pelzvieh/IPv6Droid/raw/1.0_Maintainance/IPv6Droid/Documentation/Bildschirmfoto%20Handy%20Start.png)
@@ -55,6 +43,11 @@ Die Tunnel-Daten werden abgefragt und der IPv6-Tunnel sollte aufgebaut werden. S
 ![Hauptfenster mit laufendem Tunnel](https://lh6.ggpht.com/MHTSMXgOiWwKfmwduJqoJsd2H-_DMXHM1AmQEYIOUr14nzJ1sAPQFvtDehjeMgFlXYk=h900)
 
 Am besten testen Sie gleich, ob IPv6 nun auf Ihrem Gerät funktioniert, z.B. mit folgendem Dienst: http://test-ipv6.com
+
+## IPv6Droid auf weiteren Geräten verwenden
+Wenn Sie weitere Geräte mit Ihrem Google-Konto verwenden, aber auch wenn Sie ein Gerät einmal zurücksetzen oder austauschen müssen, installieren Sie einfach IPv6Droid. Sie müssen die App nicht erneut bezahlen, da sie Ihrem Konto zugeordnet ist.
+
+Öffnen Sie anschließend die App; es erscheint automatisch nach einigen Sekunden die Anzeige ihrer 4 abonnierten Tunnel. Wählen Sie einen Tunnel aus, den Sie noch auf keinem anderen Gerät verwenden und drücken den Start-Knopf.
 
 # Weitere Informationen
 
