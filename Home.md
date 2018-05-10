@@ -75,4 +75,4 @@ I put IPv6Droid under GPL. You're very welcome to contribute!
 
 Please find the privacy statement (in German) under the following link:
 
-http://www.flying-snail.de/datenschutzrichtlinie.html#ipv6droid
+http://flyingsnail.de/datenschutzrichtlinie.html#ipv6droid
