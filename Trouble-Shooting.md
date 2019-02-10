@@ -1,8 +1,3 @@
-### My setup suddenly stopped working at 2017-06-06
-
-Probably you were using an AYIYA tunnel at SixXS.net. They stopped their services at this date exactly.
-
-
 ### No IPv6 traffic although Tunnel up, progress is showing "transmitting", no error messages
 
 * Check if your device is running Android 4.4.x. If so, I recommend that you undo the purchase in Google Play. If you're brave, you might want to check out [[how to run on Android 4.4]]
@@ -19,3 +14,7 @@ Probably you were using an AYIYA tunnel at SixXS.net. They stopped their service
 ** Cross-check that you're using the correct user name and password for your server
 ** Cross-check that you didn't misspell your servers hostname under the hostname setting.
 ** Cross-check that your (IPv4) internet connection is functional.
+
+### My setup suddenly stopped working at 2017-06-06
+
+Probably you were using an AYIYA tunnel at SixXS.net. They stopped their services at this date exactly.
