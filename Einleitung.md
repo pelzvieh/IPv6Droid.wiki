@@ -13,16 +13,14 @@ IPv6Droid ist ein IPv6-Tunnel-Client für Android, d.h. stellt IPv6-Unterstützu
 Die App kann grundsätzlich gleichermaßen auf Smartphones oder Tablets laufen, vielleicht sogar auf einem Android-Fernseher :-)
 
 Auf dem Gerät muss eine der folgenden Versionen von Android laufen:
-* 4.0.x, 4.1.x, 4.2.x, 4.3.x
 * 5.0.x, 5.1.x
-* 6.0.x
+* 6.x
+* 7.x
+* 8.x
+* 9.x
 (und hoffentlich viele zukünftige).
 
 **Sie benötigen keinen Root-Zugriff auf Ihr Gerät!**
-
-Allerdings: Ein **Fehler in Android 4.4x** verhindert, dass IPv6Droid überhaupt funktioniert. Sollten Sie ihr Gerät für Root-Zugriff geöffnet haben, können Sie eine Option in IPv6Droid aktivieren, dieses Problem von Android zu umgehen; in diesem Fall wird IPv6Droid brutale Änderungen am IPv6-Routing Ihres Gerätes vornehmen.
-
-Ich empfehle jedoch, IPv6Droid unter Android 4.4x nicht zu verwenden.
 
 ## IPv6Droid herunterladen und installieren
 * direkt auf’s Gerät: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
