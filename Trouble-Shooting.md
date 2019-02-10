@@ -18,3 +18,11 @@
 ### My setup suddenly stopped working at 2017-06-06
 
 Probably you were using an AYIYA tunnel at SixXS.net. They stopped their services at this date exactly.
+
+### I'm still having trouble not listed here ###
+
+Please send an e-mail to support@flying-snail.de. Please include, as far as possible, the following information:
+* as much detail on the problem and its context as possible, but do NOT include personal data, passwords, credit card details or other sensitive information
+* a screenshot of the disturbed dialogue or 3rd party app (remember to erase sensitive information if applicable)
+* a screenshot of IPv6Droids statistics page
+* in case IPv6Droid reports the tunnel as running, call https://test-ipv6.com, wait for the tests to complete and include a screenshot of the result
