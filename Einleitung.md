@@ -50,7 +50,9 @@ Wenn Sie weitere Geräte mit Ihrem Google-Konto verwenden, aber auch wenn Sie ei
 # Weitere Informationen
 
 * Lesen Sie die [[Anleitung]]. Und tragen Sie gerne etwas zu IPv6Droid bei!
-* Treten Sie der IPv6-Gruppe auf [Google Plus](https://plus.google.com/communities/117623321213806991611) bei.
+* Probleme? Vielleicht finden Sie die Lösung unter [[trouble shooting]]
+* Treten Sie der [Diskussionsgruppe](https://matrix.to/#/!qIEpwTKYYJECuPNzlt:flying-snail-matrix.nsupdate.info?via=flying-snail-matrix.nsupdate.info) im Matrix Social Web bei
+* Abonnieren Sie die IPv6-Gruppe auf [Google Groups](https://groups.google.com/forum/#!forum/ipv6droid) bei.
 
 # Lizenzen
 
