@@ -44,6 +44,10 @@ The device must run one of the following versions of Android:
 
 You might want to test that IPv6 is working on your device, for example by calling this URL: http://test-ipv6.com
 
+## Still having trouble?
+
+Refer to [[Trouble Shooting]]
+
 # Using IPv6Droid on multiple devices
 
 * On your other android devices, also install IPv6Droid and open the app
@@ -55,7 +59,9 @@ You might want to test that IPv6 is working on your device, for example by calli
 # More reading
 
 * Find out more in the [[user manual]]. Also, feel free to contribute!
-* Join the community on [Google Plus](https://plus.google.com/communities/117623321213806991611).
+* Having trouble? See [[trouble shooting]]
+* Join [discussion forum](https://matrix.to/#/!qIEpwTKYYJECuPNzlt:flying-snail-matrix.nsupdate.info?via=flying-snail-matrix.nsupdate.info) in the Matrix social net
+* Subscribe to the [IPv6Droid group on Google Groups](https://groups.google.com/forum/#!forum/ipv6droid).
 
 # Licenses
 
