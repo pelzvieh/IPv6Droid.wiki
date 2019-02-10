@@ -21,15 +21,14 @@ Worry no more. IPv6Droid is the one-stop solution of your Android-powered smartp
 No matter if it's a mobile phone or a tablet, perhaps even an Android TV (untested).
 
 The device must run one of the following versions of Android:
-* 4.0.x, 4.1.x, 4.2.x, 4.3.x
 * 5.0.x, 5.1.x
 * 6.0.x
 * 7.0.x
+* 8.x
+* 9.x
 (and hopefully lots to come).
 
 **You don't need root access at your Android device.**
-
-**Caveat:** IPv6Droid and Android 4.4.x do not go together well because of severe bugs in these Android releases concerning VPN functionality: [[how to run on Android 4.4]] (...and you will need root access...)
 
 ## Get IPv6Droid stable
 * right onto your device: [Google Play](https://play.google.com/store/apps/details?id=de.flyingsnail.ipv6droid)
