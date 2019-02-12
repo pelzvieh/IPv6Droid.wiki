@@ -27,7 +27,7 @@ Auf dem Gerät muss eine der folgenden Versionen von Android laufen:
 * oder bauen Sie die App selbst: [[how to build]]
 
 ## IPv6Droid erstmals starten
-* Öffnen Sie die App und warten einfach ein paar Sekunden und drücken dann den "Abonnieren"-Knopf. Es erscheint der übliche Google-eigene Dialog und führt Sie durch den Kauf. Es ist nicht erforderlich, bei uns ein Konto zu eröffnen oder Kreditkartendaten zu hinterlegen.
+* Öffnen Sie die App und warten einfach ein paar Sekunden und drücken dann den "Abonnieren"-Knopf. Es erscheint der übliche Google-eigene Dialog und führt Sie durch den Kauf. Bitte lesen Sie sorgfältig die [[Leistungsbeschreibung]] und darin beschriebenen Mitwirkungspflichten! Es ist nicht erforderlich, bei uns ein Konto zu eröffnen oder Kreditkartendaten zu hinterlegen.
 * Nach erfolgreichem Abschluss des Kaufes aktualisiert sich die Anzeige und zeigt 4 Tunnel als verfügbar an.
 * Drücken Sie den Linkspfeil oder den Zurück-Knopf, um in den Hauptbildschirm zu gelangen. Wählen Sie dort einen der 4 Tunnel aus und drücken den Start-Knopf
 
