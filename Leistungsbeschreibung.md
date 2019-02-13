@@ -1,3 +1,5 @@
+English version: [[service description]]
+
 Bitte lesen Sie sorgfältig, welche Leistung Sie durch Abonnement von IPv6-Tunneln aus IPv6Droid heraus erhalten, welche Vorsichtsmaßnahmen Sie ergreifen müssen und welchen Einschränkungen die Leistung unterliegen kann.
 
 # Funktionalität
