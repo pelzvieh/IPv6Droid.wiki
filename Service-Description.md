@@ -12,7 +12,7 @@ The service provides general connectivity, it does not implement restrictions or
 
 # obligations of the user
 
-The user must adept the way she uses the service to its specific risk, and must ensure appropriate configuration of the device and other apps:
+The user must adopt the way she uses the service to its specific risk, and must ensure appropriate configuration of the device and other apps:
 * Availability: the service may be disrupted without prior notice, even if network connectivity of the device is undisturbed. All tunnels may be disrupted at the same time. The user is responsible to use the service only in scenarios that are not critical towards service disruption. The service may not be used in scenario, where service disruption would lead to risks of life, health, damage or financial loss.
 * Privacy:
 ** If the user transmits sensitive data, using the service, she has to take care to secure the transmission (e.g. by using TLS encrypted connections - "https"). The service does not provide data encryption.
