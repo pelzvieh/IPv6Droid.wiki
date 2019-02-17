@@ -19,6 +19,15 @@
 
 Probably you were using an AYIYA tunnel at SixXS.net. They stopped their services at this date exactly.
 
+### I cannot cancel my subscription
+
+It's easy, you can cancel your subscription even when IPv6Droid is no longer available (e.g. because you switched to a new mobile):
+* Call up Google Play on any of your Android devices you're using with the Google account that runs the subscription (alternatively, call https://play.google.com from a browser, then login to that Google account; password is required)
+* If the side menu on the left hand side is not visible, tap the menu symbol (three horizontal lines) showing within the search bar
+* Tap/click on the menu item "my subscriptions"
+* Here you see all your subscriptions. Cancel those you do not require anymore.
+* You will be able to use your tunnels until the end of the paid period. This does not affect subscription cancellation, i.e. is safe to do.
+
 ### I'm still having trouble not listed here ###
 
 Please send an e-mail to support@flying-snail.de. Please include, as far as possible, the following information:
