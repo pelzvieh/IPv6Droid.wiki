@@ -26,6 +26,7 @@ The device must run one of the following versions of Android:
 * 7.0.x
 * 8.x
 * 9.x
+* 10.x
 (and hopefully lots to come).
 
 **You don't need root access at your Android device.**
