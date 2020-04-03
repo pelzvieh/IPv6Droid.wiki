@@ -22,9 +22,9 @@ You would see a warning at http://test-ipv6.com/ in these cases:
 * Your account usually has more than one tunnel enabled, you have to select the one that should be used. The tunnels will be listed on the start page, the selected one is highlighted with a tick.
 * Call up "subscription" from the menu; this will update your subscription information, plus information if the subscription is expired. (this is *not* relevant if you run your own server)
 * If running your own server  &mdash; you would know if you do &mdash; also check the following:
-** Cross-check that you're using the correct user name and password for your server
-** Cross-check that you didn't misspell your servers hostname under the hostname setting.
-** Cross-check that your (IPv4) internet connection is functional.
+* * Cross-check that you're using the correct user name and password for your server
+* * Cross-check that you didn't misspell your servers hostname under the hostname setting.
+* * Cross-check that your (IPv4) internet connection is functional.
 
 ### My setup suddenly stopped working at 2017-06-06
 
