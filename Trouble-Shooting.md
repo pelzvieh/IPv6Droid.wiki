@@ -6,6 +6,16 @@
 * Stop and start the tunnels
 * Retest IPv6 connectivity, e.g. at http://test-ipv6.com/
 
+### Name lookup of IPv6 only domain names fails, IPv4 is used for dual stack services
+You would see a warning at http://test-ipv6.com/ in these cases:
+> IPv6 connections work, but connections using DNS names do not use IPv6. For some reason, your browser or your OS is not doing IPv6 DNS 'AAAA' lookups
+1. stop any running tunnel using the stop icon in the action bar
+1. call up the extended menu via the three dots in the action bar (or the dedicated menu key of your device in case it has one)
+1. select the „Settings“ entry
+1. swipe down to route settings and activate the option to use public DNS servers
+1. switch back to the main screen (via the left arrow in the action bar)
+1. start the tunnel again using the „play“ icon in the action bar.
+
 ### "This configuration will not work on this device"
 
 * A notification will be available with additional information, please check this.
